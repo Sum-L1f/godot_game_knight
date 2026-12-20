@@ -8,6 +8,7 @@ This is a 2D platformer prototype built with Godot, based on a tutorial develope
 
 - Move: A/D or Left/Right
 - Jump: Space
+- Run: Shift
 
 ## Current Features (from tutorial base)
 - Basic player movement (run, jump)
