@@ -31,6 +31,7 @@ This is a 2D platformer prototype built with Godot, based on a tutorial develope
 ## How to Run
 1. Open the project in Godot
 2. Press F5 to run the main scene
+
 (or download the game directly: https://suml1f.itch.io/knight)
 
 ## Author
