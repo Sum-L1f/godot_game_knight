@@ -1,0 +1,36 @@
+This is a 2D platformer prototype built with Godot, based on a tutorial developed by Brackeys, with my own modifications in progress.
+
+## Status
+
+**Work in Progress**: Currently extending the tutorial base with my own features. See "Planned Modifications" below.
+
+## How to Play
+
+- Move: A/D or Left/Right
+- Jump: Space
+
+## Current Features (from tutorial base)
+- Basic player movement (run, jump)
+- Tile-based level layout
+- A slime as an enemy
+- A collectible system with score tracking
+
+## Planned Modifications (in progress)
+
+- [ ] Add more enemies
+- [ ] Add powerups
+- [ ] Add coyote time and double jump
+- [ ] Add hit effects and a health system
+- [ ] Distinguish between walking and running
+      
+## Tech Stack
+
+- Engine: Godot v4.7.1
+- Language: GDScript
+
+## How to Run
+1. Open the project in Godot
+2. Press F5 to run the main scene
+
+## Author
+Yang Jingyuan — HKUST CSE, Year 1
