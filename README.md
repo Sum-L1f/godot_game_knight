@@ -19,9 +19,10 @@ This is a 2D platformer prototype built with Godot, based on a tutorial develope
 
 - [ ] Add more enemies
 - [ ] Add powerups
-- [ ] Add coyote time and double jump
+- [x] Add coyote time and jump buffer
 - [ ] Add hit effects and a health system
-- [ ] Distinguish between walking and running
+- [x] Distinguish between walking and running
+- [ ] Add double jump
       
 ## Tech Stack
 
